@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.2](https://github.com/JackCuthbert/fold/compare/v1.6.1...v1.6.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **docs:** serve the user guide from the custom domain root ([7cebbfa](https://github.com/JackCuthbert/fold/commit/7cebbfa719e6c7c349dcdb83deafd48675e381a6))
+
 ## [1.6.1](https://github.com/JackCuthbert/fold/compare/v1.6.0...v1.6.1) (2026-11-14)
 
 
