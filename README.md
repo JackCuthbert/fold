@@ -216,7 +216,7 @@ so only the one real-CalDAV spec needs Docker. See
 
 - Specifications: [docs/specs](docs/specs/overview.md)
 - Architecture decisions: [docs/architecture](docs/architecture)
-- User guide: <https://jackcuthbert.github.io/fold/> (source in `apps/docs/guide`)
+- User guide: <https://fold.jackcuthbert.dev/> (source in `apps/docs/guide`)
 - Development notes: [docs/development](docs/development)
 - Agent rules: [CLAUDE.md](CLAUDE.md)
 
@@ -229,6 +229,6 @@ locally with live reload:
 bun run docs
 ```
 
-That serves it at `http://localhost:5174/fold/`. To check what would
+That serves it at `http://localhost:5174/`. To check what would
 actually ship: `bun run docs:build`, then `bun run docs:preview`. See
 [docs/specs/docs-site.md](docs/specs/docs-site.md).

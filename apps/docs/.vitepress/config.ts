@@ -11,9 +11,9 @@ export default defineConfig({
   title: 'Fold',
   description: 'A calm todo client for your own CalDAV server.',
 
-  // GitHub Pages project page: jackcuthbert.github.io/fold/. The one line
-  // to change for a custom domain — set it to '/' and add a CNAME.
-  base: '/fold/',
+  // Served from the custom domain root (fold.jackcuthbert.dev). The project
+  // page path (jackcuthbert.github.io/fold/) would need '/fold/' here.
+  base: '/',
 
   srcDir: 'guide',
   cleanUrls: true,
@@ -28,12 +28,12 @@ export default defineConfig({
   // from a build by definition rather than dead.
   ignoreDeadLinks: [/^https?:\/\/localhost/],
 
-  // These hrefs carry the base explicitly: head links are emitted verbatim,
-  // so a bare '/favicon-32.png' would 404 under the /fold/ project page.
+  // Head links are emitted verbatim, so these hrefs must carry the base
+  // explicitly if it ever changes from '/'.
   // The SVG goes first so browsers that support it skip the PNG entirely.
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/fold/fold-mark.svg' }],
-    ['link', { rel: 'icon', type: 'image/png', href: '/fold/favicon-32.png' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/fold-mark.svg' }],
+    ['link', { rel: 'icon', type: 'image/png', href: '/favicon-32.png' }],
     ['meta', { name: 'theme-color', content: '#7a5c3e' }],
 
     // Lora and Cabin, the app's reading and chrome faces (theme/fold.css).
