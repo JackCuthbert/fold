@@ -56,7 +56,7 @@ pass**; fix the link, or move the target back.
 
 ## Deployment
 
-**Published at <https://jackcuthbert.github.io/fold/>** by
+**Published at <https://fold.jackcuthbert.dev/>** by
 `.github/workflows/docs.yml`, which builds on every push and PR touching
 the docs and deploys from `main`.
 
@@ -89,9 +89,11 @@ but it should be chosen rather than discovered.
 set to GitHub Actions — the one step that cannot be automated — and the
 first deploy ran.)*
 
-**`base` is the one line that must match the URL.** It is `'/fold/'` for
-the default project page (`jackcuthbert.github.io/fold/`); a custom domain
-needs `'/'` and a `CNAME` file. Get it wrong and every asset 404s while the
+**`base` is the one line that must match the URL.** It is `'/'` for the
+custom domain (`fold.jackcuthbert.dev`, set in Settings → Pages); the default
+project page (`jackcuthbert.github.io/fold/`) would need `'/fold/'`, and the
+explicit favicon hrefs in `head` would need the same prefix. No `CNAME` file
+is needed: Pages ignores it when deploying from GitHub Actions. Get it wrong and every asset 404s while the
 HTML still renders — the failure looks like a broken stylesheet, not a
 misconfiguration.
 
